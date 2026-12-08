@@ -10,7 +10,7 @@ export default function Connection() {
 
   const readStatus = async () => {
     try {
-      const response = await axios.get(`${HTTP_SERVER}/lab6/connection`);
+      const response = await axios.get(`${HTTP_SERVER}/lab6/status`);
       setStatus(response.data);
     } catch {
       setStatus({ error: "Could not reach the server." });
